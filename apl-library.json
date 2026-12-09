@@ -1,20 +1,20 @@
 {
-  "name": "lucopy",
-  "package": "LucoPy",
-  "version": "1.0.0",
-  "title": "مكتبة lucopy — مكتبة LucoPy للغة APL للغة APL",
-  "description": "مكتبة LucoPy للغة APL. كلمات عربية للغة APL تلف حزمة LucoPy.",
-  "entry": "lucopy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "LucoPy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lucopy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lucopy"
+ "name": "lucopy",
+ "package": "LucoPy",
+ "version": "1.0.0",
+ "title": "مكتبة lucopy للغة APL",
+ "description": "مكتبة LucoPy للغة APL. كلمات عربية للغة APL تلف حزمة LucoPy.",
+ "entry": "lucopy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "LucoPy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lucopy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lucopy"
 }
